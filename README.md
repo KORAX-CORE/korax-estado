@@ -15,3 +15,5 @@ Los scripts son copia de los del repositorio privado de Korax
 (`scripts/operacion/`). Un cambio se hace allá primero y se copia acá.
 
 © Korax. Todos los derechos reservados.
+
+Estado de las mediciones: pestaña [Actions](../../actions) de este repositorio.
