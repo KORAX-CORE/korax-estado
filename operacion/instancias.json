@@ -1,0 +1,9 @@
+{
+  "_nota": "Instancias que consulta el monitor de disponibilidad (.github/workflows/disponibilidad.yml). Se puede reemplazar sin tocar main con la variable del repositorio MONITOREO_INSTANCIAS (mismo formato). Sin datos de clientes: solo direcciones públicas. tipo 'aplicacion' = instancia de Korax AML (pantalla de ingreso, /version.json y el 401 esperado de la API v1); tipo 'panel' = la consola de licencias (página y /version.json); tipo 'sitio' = solo la página. sla = true si la instancia tiene nivel de servicio comprometido (Anexo A, 1.2: prueba y demostraciones no lo tienen). activa = false la saltea sin borrarla del registro.",
+  "instancias": [
+    { "id": "app",       "nombre": "Instancia de producción",   "url": "https://app.korax.ar",       "tipo": "aplicacion", "sla": true,  "activa": true },
+    { "id": "prueba",    "nombre": "Ambiente de prueba",        "url": "https://prueba.korax.ar",    "tipo": "aplicacion", "sla": false, "activa": true },
+    { "id": "sitio",     "nombre": "Sitio comercial",           "url": "https://korax.ar",           "tipo": "sitio",      "sla": false, "activa": true },
+    { "id": "dashboard", "nombre": "Consola de licencias",      "url": "https://dashboard.korax.ar", "tipo": "panel",      "sla": false, "activa": true }
+  ]
+}

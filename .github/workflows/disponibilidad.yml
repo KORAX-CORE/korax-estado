@@ -1,0 +1,45 @@
+# Registro público de disponibilidad de Korax (sin datos de clientes).
+#
+# Cada 5 minutos consulta las direcciones públicas de operacion/instancias.json
+# (pantalla de ingreso, /version.json y el 401 que la API v1 da sin credencial)
+# y guarda cada medición en la rama `monitoreo`: fecha, estado HTTP, latencia
+# y versión. Corre en modo «solo registro» (--en-seco): no abre issues ni
+# manda correos. Los avisos los da el monitor principal (Better Stack) y el
+# informe mensual de disponibilidad lo arma el repositorio privado de Korax
+# con estas mediciones.
+#
+# Está en un repositorio público porque ahí GitHub Actions no cobra minutos:
+# cada 5 minutos son unos 8.640 por mes.
+name: disponibilidad
+
+on:
+  schedule:
+    - cron: '*/5 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write   # registra en la rama monitoreo
+
+concurrency:
+  group: disponibilidad
+  cancel-in-progress: false
+
+jobs:
+  medir:
+    if: vars.MONITOREO_ACTIVO == 'si' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+      - name: Abrir la rama monitoreo
+        run: bash scripts/operacion/rama-monitoreo.sh abrir _monitoreo
+      - name: Medir las instancias
+        env:
+          MONITOREO_INSTANCIAS: ${{ vars.MONITOREO_INSTANCIAS }}
+        run: node scripts/operacion/monitor.mjs --datos _monitoreo --en-seco
+      - name: Registrar en la rama monitoreo
+        if: always()
+        run: bash scripts/operacion/rama-monitoreo.sh publicar _monitoreo "monitoreo — mediciones $(date -u +%Y-%m-%dT%H:%MZ)"
