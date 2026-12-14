@@ -1,0 +1,13 @@
+# Dependabot: solo las acciones de GitHub (este repositorio no tiene
+# dependencias de npm). Mismo criterio que korax-aml.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "06:00"
+      timezone: America/Argentina/Buenos_Aires
+    open-pull-requests-limit: 5
+    labels: [dependencias]
