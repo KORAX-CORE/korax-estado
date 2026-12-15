@@ -4,30 +4,30 @@
       "fallas_seguidas": 0,
       "issue": null,
       "caida_desde": null,
-      "ultima": "2026-12-15T07:10:30Z",
+      "ultima": "2026-12-15T07:15:39Z",
       "ultimo_motivo": null
     },
     "prueba": {
       "fallas_seguidas": 0,
       "issue": null,
       "caida_desde": null,
-      "ultima": "2026-12-15T07:10:30Z",
+      "ultima": "2026-12-15T07:15:39Z",
       "ultimo_motivo": null
     },
     "sitio": {
       "fallas_seguidas": 0,
       "issue": null,
       "caida_desde": null,
-      "ultima": "2026-12-15T07:10:30Z",
+      "ultima": "2026-12-15T07:15:39Z",
       "ultimo_motivo": null
     },
     "dashboard": {
       "fallas_seguidas": 0,
       "issue": null,
       "caida_desde": null,
-      "ultima": "2026-12-15T07:10:30Z",
+      "ultima": "2026-12-15T07:15:39Z",
       "ultimo_motivo": null
     }
   },
-  "actualizado": "2026-12-15T07:10:30.000Z"
+  "actualizado": "2026-12-15T07:15:39.227Z"
 }
