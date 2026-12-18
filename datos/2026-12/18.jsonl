@@ -826,3 +826,7 @@
 {"t":"2026-12-18T16:55:51Z","i":"prueba","ok":false,"ms":686,"c":[["/",200,484],["/version.json",200,466],["/api/v1/estado",410,686]],"v":"4.64.1","e":"/api/v1/estado respondió 410 (se esperaba 401)"}
 {"t":"2026-12-18T16:55:51Z","i":"sitio","ok":true,"ms":77,"c":[["/",200,77]]}
 {"t":"2026-12-18T16:55:51Z","i":"dashboard","ok":true,"ms":242,"c":[["/",200,242],["/version.json",200,222]],"v":"0.4.0"}
+{"t":"2026-12-18T17:00:34Z","i":"app","ok":false,"ms":434,"c":[["/",200,306],["/version.json",200,226],["/api/v1/estado",410,434]],"v":"4.64.1","e":"/api/v1/estado respondió 410 (se esperaba 401)"}
+{"t":"2026-12-18T17:00:34Z","i":"prueba","ok":false,"ms":361,"c":[["/",200,100],["/version.json",200,97],["/api/v1/estado",410,361]],"v":"4.64.1","e":"/api/v1/estado respondió 410 (se esperaba 401)"}
+{"t":"2026-12-18T17:00:34Z","i":"sitio","ok":true,"ms":182,"c":[["/",200,182]]}
+{"t":"2026-12-18T17:00:34Z","i":"dashboard","ok":true,"ms":163,"c":[["/",200,159],["/version.json",200,163]],"v":"0.4.0"}
