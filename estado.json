@@ -1,18 +1,18 @@
 {
   "instancias": {
     "app": {
-      "fallas_seguidas": 1074,
+      "fallas_seguidas": 1075,
       "issue": -1,
       "caida_desde": "2026-12-17T17:00:31Z",
-      "ultima": "2026-12-21T08:55:50Z",
+      "ultima": "2026-12-21T09:00:37Z",
       "ultimo_motivo": "/api/v1/estado respondió 410 (se esperaba 401)",
       "correo": false
     },
     "prueba": {
-      "fallas_seguidas": 1073,
+      "fallas_seguidas": 1074,
       "issue": -1,
       "caida_desde": "2026-12-17T17:05:35Z",
-      "ultima": "2026-12-21T08:55:50Z",
+      "ultima": "2026-12-21T09:00:37Z",
       "ultimo_motivo": "/api/v1/estado respondió 410 (se esperaba 401)",
       "correo": false
     },
@@ -20,16 +20,16 @@
       "fallas_seguidas": 0,
       "issue": null,
       "caida_desde": null,
-      "ultima": "2026-12-21T08:55:50Z",
+      "ultima": "2026-12-21T09:00:37Z",
       "ultimo_motivo": null
     },
     "dashboard": {
       "fallas_seguidas": 0,
       "issue": null,
       "caida_desde": null,
-      "ultima": "2026-12-21T08:55:50Z",
+      "ultima": "2026-12-21T09:00:37Z",
       "ultimo_motivo": null
     }
   },
-  "actualizado": "2026-12-21T08:55:50.844Z"
+  "actualizado": "2026-12-21T09:00:37.278Z"
 }
